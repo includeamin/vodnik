@@ -45,7 +45,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 blake3 = "1.8.7"
 flate2 = "1.1.10"
 brotli = "9.0.0"
-mimalloc = "0.1.52"
+mimalloc = "3.7.3"
 quick-xml = "0.42.0"
 
 [dev-dependencies]
